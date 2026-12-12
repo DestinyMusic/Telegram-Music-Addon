@@ -14,4 +14,4 @@ primary_region = "bom"  # Amsterdam (same datacenter region as Telegram DC4 for 
 
 [[vm]]
   size = "shared-cpu-1x"
-  memory = "256mb"
+  memory = "512mb"
