@@ -6,7 +6,7 @@ primary_region = "bom"  # Amsterdam (same datacenter region as Telegram DC4 for 
 [build]
 
 [http_service]
-  internal_port = 8080
+  internal_port = 3000
   force_https = true
   auto_stop_machines = false
   auto_start_machines = true
